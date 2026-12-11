@@ -17,6 +17,11 @@
     "status": "in-extension",
     "recorded": "2026-10-17"
   },
+  "copy-group-to-another-space": {
+    "status": "pull-request",
+    "url": "https://github.com/Kovospace/new-tab-links-extension/pull/237",
+    "recorded": "2026-12-11"
+  },
   "ctrl-d-saves-here": {
     "status": "in-extension",
     "recorded": "2026-10-11"
@@ -41,6 +46,16 @@
     "status": "in-extension",
     "recorded": "2026-10-11"
   },
+  "drag-to-trash": {
+    "status": "pull-request",
+    "url": "https://github.com/Kovospace/new-tab-links-extension/pull/237",
+    "recorded": "2026-12-11"
+  },
+  "duplicate-link": {
+    "status": "pull-request",
+    "url": "https://github.com/Kovospace/new-tab-links-extension/pull/237",
+    "recorded": "2026-12-11"
+  },
   "favorites": {
     "status": "pull-request",
     "url": "https://github.com/Kovospace/new-tab-links-extension/pull/208",
@@ -50,6 +65,11 @@
     "status": "pull-request",
     "url": "https://github.com/Kovospace/new-tab-links-extension/pull/208",
     "recorded": "2026-11-16"
+  },
+  "groups-on-every-space": {
+    "status": "pull-request",
+    "url": "https://github.com/Kovospace/new-tab-links-extension/pull/237",
+    "recorded": "2026-12-11"
   },
   "hide-tips": {
     "status": "in-extension",

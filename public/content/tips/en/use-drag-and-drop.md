@@ -9,7 +9,7 @@ You can:
 - move whole groups and subgroups
 - drag a closed tab or an open tab out of the side panel and save it to a group or subgroup
 - mark a link as a favorite by dropping it on the Favorites card of the side panel (with Favorites turned on)
-- delete a link by dropping it on the bar at the bottom of the page, which turns into a trash while you drag
+- delete a link, or a whole group once you confirm it, by dropping it on the bar at the bottom of the page, which turns into a trash while you drag - [Drop a link or a group on the trash](drag-to-trash.md)
 
 ![Dragging a link: the line shows where it lands, the bar at the bottom turns into a trash](../../../images/en/tips/use-drag-and-drop/presun-odkazu_1x.webp)
 
