@@ -9,7 +9,7 @@ Môžete:
 - presúvať celé skupiny a podskupiny
 - pretiahnuť zatvorenú alebo otvorenú kartu z bočného panela a uložiť ju do skupiny alebo podskupiny
 - označiť odkaz ako obľúbený pustením na kartu Obľúbené v bočnom paneli (keď máte Obľúbené zapnuté)
-- zmazať odkaz pustením na pruh v spodnej časti stránky, ktorý sa počas ťahania zmení na kôš
+- zmazať odkaz, alebo po potvrdení celú skupinu, pustením na pruh v spodnej časti stránky, ktorý sa počas ťahania zmení na kôš - [Pustite odkaz alebo skupinu do koša](drag-to-trash.md)
 
 ![Presúvanie odkazu: čiara ukazuje, kam odkaz padne, a pruh dole sa zmení na kôš](../../../images/sk/tips/use-drag-and-drop/presun-odkazu_1x.webp)
 
