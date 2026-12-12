@@ -49,16 +49,15 @@ Keď nie je čas premýšľať. Pravé tlačidlo → **Tabilinks** → **Rýchle
 
 ### Ukladajte ešte rýchlejšie
 
-Keď teraz zbierate a triediť budete neskôr: hľadáte zdroje na video, článok či dizajn a ukladáte odkaz za odkazom. Zapnite **Rýchle zbieranie odkazov** a Rýchle uloženie bude v ponuke pravého tlačidla samo a priamo - jedno kliknutie na stránku alebo na odkaz na nej.
+Keď teraz zbierate a triediť budete neskôr: hľadáte zdroje na video, článok či dizajn a ukladáte odkaz za odkazom. Zapnite **Režim rýchleho zbierania odkazov** a Rýchle uloženie bude v ponuke pravého tlačidla samo a priamo - jedno kliknutie na stránku alebo na odkaz na nej.
 
 ![Ponuka pravého tlačidla na webovej stránke s položkou „Tabilinks: Rýchle uloženie“ priamo v nej](../../../images/sk/tour/fast-paced-menu_1x.webp)
 
-Otvorte ponuku vpravo hore na novej karte → **Nastavenia** → „Vzhľad a správanie“ a pri **„Akcie v kontextovej ponuke prehliadača“** zvoľte **Rýchle zbieranie odkazov**:
+Otvorte ponuku vpravo hore na novej karte a zaškrtnite **„Režim rýchleho zbierania odkazov“**. Keď dozbierate, zase ho odškrtnite.
 
-![Ponuka vpravo hore na novej karte, „Nastavenia“ v rámčeku](../../../images/sk/tour/open-settings_1x.webp)
-![Nastavenie „Akcie v kontextovej ponuke prehliadača“ so zvoleným „Rýchle zbieranie odkazov“](../../../images/sk/tour/fast-paced-setting_1x.webp)
+![Ponuka vpravo hore na novej karte so zaškrtnutým „Režim rýchleho zbierania odkazov“](../../../images/sk/tour/fast-grabbing-switch_1x.webp)
 
-Ešte rýchlejšie, bez myši: **Alt+Shift+F** uloží stránku, na ktorej práve ste, hneď a pri ktorejkoľvek ponuke. Zelená fajka na ikone Tabilinks vám povie, že je uložená.
+Ešte rýchlejšie, bez myši: **Alt+Shift+F** uloží stránku, na ktorej práve ste, hneď a pri ktorejkoľvek ponuke. Krátky nápis „Tabilinks - uložené“ na stránke vám povie, že sa to podarilo.
 
 - [Uložiť práve prezeranú stránku](../../tips/sk/saving-from-webpage.md)
 - [Rýchle uloženie: stránka jedným kliknutím](../../tips/sk/flash-save.md)
