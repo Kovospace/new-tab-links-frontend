@@ -8,6 +8,10 @@
 
   - [Choose a light or dark theme](../../tips/en/choose-theme.md)
 
+- **Change the tint colour** - the accent on buttons, the chosen tab and the field you are typing in: Tabilinks' own amber, or one of six others.
+
+  - [Choose your accent colour](../../tips/en/accent-colour.md)
+
 - **Choose your favourite background** - one of sixteen built-in pictures, or **use your own**. In the free version too.
 
   - [Change background](../../tips/en/change-background.md)

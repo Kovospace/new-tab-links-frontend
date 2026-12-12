@@ -8,6 +8,10 @@
 
   - [Svetlý alebo tmavý vzhľad](../../tips/sk/choose-theme.md)
 
+- **Zmeňte farebný odtieň** - farbu zvýraznenia tlačidiel, zvolenej karty a poľa, do ktorého práve píšete: jantárová, vlastná farba Tabilinks, alebo jedna zo šiestich ďalších.
+
+  - [Vyberte si farbu zvýraznenia](../../tips/sk/accent-colour.md)
+
 - **Vyberte si obľúbené pozadie** - jeden zo šestnástich vstavaných obrázkov, alebo **použite vlastný**. Aj v bezplatnej verzii.
 
   - [Zmena pozadia](../../tips/sk/change-background.md)

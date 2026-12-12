@@ -1,6 +1,6 @@
 ![Stránka uložená z ponuky pravého tlačidla jedným kliknutím, rovno v skupine odkazov](../../../images/sk/home-features/flash-save/flash-save.svg)
 
-# Uloženie jedným kliknutím
+# Zbierajte hneď, trieďte neskôr
 
 - Pre tých, čo **zbierajú odkazy rýchlo**: pri zháňaní materiálu na projekt stále nachádzate stránky, ktoré stoja za to - a nie je čas rozhodovať, kam ktorá patrí.
 
@@ -8,7 +8,7 @@
 
 - Ešte rýchlejšie? Jedno nastavenie nechá v ponuke pravého tlačidla len Rýchle uloženie - jedno kliknutie na stránku.
 
-- **Zbierajte hneď, triedte neskôr**: keď je materiál pokope, pretiahnite odkazy do skupín, kam patria.
+- **Triedenie počká**: keď je materiál pokope, pretiahnite odkazy do skupín, kam patria.
 
 - Ideálne napríklad pre **tvorcov obsahu na YouTube**, ktorí zbierajú zdroje, hudbu a zábery na ďalšie video - alebo pre každého, kto si pred písaním, tvorbou či nákupom robí prieskum.
 
