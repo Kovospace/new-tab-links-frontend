@@ -10,6 +10,10 @@
   - [Profily](../../tips/sk/discover-profiles.md)
   - [Čo je skupina]()
 
+- Niektoré odkazy patria všade - vyhľadávače, AI chat, pošta. Majte ich v jednej skupine a **zobrazte ju na každej ploche**:
+
+  - [Skupina na každej ploche](../../tips/sk/groups-on-every-space.md)
+
 - **Tabilinks** poslúži aj ako **jednoduchý organizér skupín kariet**:
 
   - [Otvorenie odkazov podskupiny v skupine kariet](../../tips/sk/subgroup-links-into-tab-group.md)
