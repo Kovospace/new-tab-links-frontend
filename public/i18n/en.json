@@ -51,7 +51,9 @@
     "copyrightNotice": "© {year} {author}"
   },
   "tour": {
-    "heading": "Take the tour"
+    "heading": "Take the tour",
+    "loading": "Loading…",
+    "loadFailed": "The tour could not be loaded. Try again in a moment."
   },
   "home": {
     "addToChrome": "Add to Chrome",

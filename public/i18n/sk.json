@@ -51,7 +51,9 @@
     "copyrightNotice": "© {year} {author}"
   },
   "tour": {
-    "heading": "Prehliadka"
+    "heading": "Prehliadka",
+    "loading": "Načítava sa…",
+    "loadFailed": "Prehliadku sa nepodarilo načítať. Skúste to o chvíľu znova."
   },
   "home": {
     "addToChrome": "Pridať do Chromu",

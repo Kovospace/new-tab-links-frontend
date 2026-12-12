@@ -13,13 +13,14 @@
 // several crawlers still refuse WebP), the favicons, apple-touch-icon and the flags.
 //
 // A reference is any of:
-//   markdown   public/content/{tips,home-features,legal}/<language>/*.md — a short name resolved in
-//              the file's image folder (tips/<slug>, home-features/<slug>, legal), a ./ or ../ path
+//   markdown   public/content/{tips,home-features,legal,tour}/<language>/*.md — a short name resolved in
+//              the file's image folder (tips/<slug>, home-features/<slug>, legal, tour), a ./ or ../ path
 //              resolved from the file, or an absolute /images/… path. HTML comments do not count.
 //   code       src/**/*.{html,ts} — '<path>' | localizedImage and buildLocalizedImageUrl('<path>'),
 //              which must exist in EVERY language, and quoted '/images/…' literals.
 // images/<language>/demo/ is referenced by nothing yet: the screenshots of the removed home page
-// slideshow, kept for the tour page. It is left out of the unreferenced list until that page uses it.
+// slideshow. The tour page has pictures of its own (images/<language>/tour/), so it is only left out
+// of the unreferenced list until the owner decides whether to delete it.
 //
 // Densities: an image named <name>_<N>x.<png|jpg> with N > 1 is a high-density original. Before
 // encoding, `convert` derives every missing lower density from it — <name>_1x … <name>_<N-1>x,
@@ -87,7 +88,7 @@ function imageFolderOf(kind, markdownFile) {
   const name = basename(markdownFile, '.md');
   if (kind === 'tips') return `tips/${name}`;
   if (kind === 'home-features') return `home-features/${name.replace(/^\d+-/, '')}`;
-  return 'legal';
+  return kind;
 }
 
 /** Every image address a markdown file writes, outside HTML comments. */
@@ -136,7 +137,7 @@ function lineOf(text, needle) {
 /** References from the site's markdown. */
 function collectMarkdownReferences() {
   const references = [];
-  for (const kind of ['tips', 'home-features', 'legal']) {
+  for (const kind of ['tips', 'home-features', 'legal', 'tour']) {
     for (const language of languages) {
       const folder = join(CONTENT_ROOT, kind, language);
       for (const file of listFiles(folder).filter((path) => path.endsWith('.md'))) {

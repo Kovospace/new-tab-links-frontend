@@ -1,1 +1,7 @@
-// Styling is deliberately left to be written by hand; these are the hooks to write it against.
+// The tour's markdown is styled by RenderedMarkdown; a difference for this page belongs in a
+// --markdown-* property set on .tour, not in a rule for the markdown's elements.
+.tour {
+  --markdown-heading-2-offset: 2em;
+  --markdown-heading-3-offset: 1.5em;
+  --markdown-image-max-height: 80vh;
+}

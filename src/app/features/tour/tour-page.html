@@ -1,5 +1,13 @@
-<article>
+<article class="tour">
   <section>
     <h1>{{ 'tour.heading' | translate }}</h1>
+
+    @if (viewModel.isLoading()) {
+      <i role="status">{{ 'tour.loading' | translate }}</i>
+    } @else if (viewModel.failureMessage()) {
+      <p role="alert">{{ viewModel.failureMessage() }}</p>
+    } @else {
+      <app-rendered-markdown [html]="viewModel.renderedHtml()" />
+    }
   </section>
 </article>
