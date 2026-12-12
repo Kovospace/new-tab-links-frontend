@@ -20,7 +20,7 @@ Skupina je stĺpec odkazov, ktoré patria k sebe. Kliknite na **„Vytvoriť prv
 
 ## 3. Viacero spôsobov, ako uložiť odkaz - vyberte si ten svoj
 
-Sú tri: ukladacie okno, rovno do skupiny z ponuky pravého tlačidla a Rýchle uloženie.
+Sú štyri: ukladacie okno, rovno do skupiny z ponuky pravého tlačidla, Rýchle uloženie a ešte rýchlejšie Rýchle uloženie.
 
 ### Ukladacie okno
 
@@ -46,6 +46,19 @@ Keď nie je čas premýšľať. Pravé tlačidlo → **Tabilinks** → **Rýchle
 
 ![Ponuka pravého tlačidla na webovej stránke, Tabilinks, Rýchle uloženie](../../../images/sk/tour/flash-save-menu_1x.webp)
 ![Skupina „Rýchle uloženie“ s uloženými stránkami](../../../images/sk/tour/flash-save-group_1x.webp)
+
+### Ukladajte ešte rýchlejšie
+
+Keď teraz zbierate a triediť budete neskôr: hľadáte zdroje na video, článok či dizajn a ukladáte odkaz za odkazom. Zapnite **Rýchle zbieranie odkazov** a Rýchle uloženie bude v ponuke pravého tlačidla samo a priamo - jedno kliknutie na stránku alebo na odkaz na nej.
+
+![Ponuka pravého tlačidla na webovej stránke s položkou „Tabilinks: Rýchle uloženie“ priamo v nej](../../../images/sk/tour/fast-paced-menu_1x.webp)
+
+Otvorte ponuku vpravo hore na novej karte → **Nastavenia** → „Vzhľad a správanie“ a pri **„Akcie v kontextovej ponuke prehliadača“** zvoľte **Rýchle zbieranie odkazov**:
+
+![Ponuka vpravo hore na novej karte, „Nastavenia“ v rámčeku](../../../images/sk/tour/open-settings_1x.webp)
+![Nastavenie „Akcie v kontextovej ponuke prehliadača“ so zvoleným „Rýchle zbieranie odkazov“](../../../images/sk/tour/fast-paced-setting_1x.webp)
+
+Ešte rýchlejšie, bez myši: **Alt+Shift+F** uloží stránku, na ktorej práve ste, hneď a pri ktorejkoľvek ponuke. Zelená fajka na ikone Tabilinks vám povie, že je uložená.
 
 - [Uložiť práve prezeranú stránku](../../tips/sk/saving-from-webpage.md)
 - [Rýchle uloženie: stránka jedným kliknutím](../../tips/sk/flash-save.md)

@@ -20,7 +20,7 @@ A group is a column of links that belong together. Click **"Create first group"*
 
 ## 3. Several ways to save a link - choose what fits you best
 
-There are three: the save window, straight into a group from the right-click menu, and Flash save.
+There are four: the save window, straight into a group from the right-click menu, Flash save, and Flash save made even faster.
 
 ### The save window
 
@@ -46,6 +46,19 @@ For when there is no time to think about it. Right-click → **Tabilinks** → *
 
 ![The right-click menu on a web page, Tabilinks, Flash save](../../../images/en/tour/flash-save-menu_1x.webp)
 ![The "Flash save" group with the pages kept in it](../../../images/en/tour/flash-save-group_1x.webp)
+
+### Save even faster
+
+For when you collect now and sort later: gathering sources for a video, an article or a design, and grabbing link after link. Turn on **Fast-paced link grabbing** and Flash save stands alone, right in the right-click menu - one click per page, or per link on it.
+
+![The right-click menu on a web page with "Tabilinks: Flash save" straight in it](../../../images/en/tour/fast-paced-menu_1x.webp)
+
+Open the menu at the top right of the new tab → **Settings** → "UI and behavior", and under **"Browser context menu actions"** choose **Fast-paced link grabbing**:
+
+![The menu at the top right of the new tab, "Settings" framed](../../../images/en/tour/open-settings_1x.webp)
+![The "Browser context menu actions" setting with "Fast-paced link grabbing" chosen](../../../images/en/tour/fast-paced-setting_1x.webp)
+
+Faster still, without the mouse: **Alt+Shift+F** saves the page you are on at once, whichever menu you chose. A green tick on the Tabilinks icon tells you it is saved.
 
 - [Save the page you are viewing](../../tips/en/saving-from-webpage.md)
 - [Flash save: keep a page in one click](../../tips/en/flash-save.md)
