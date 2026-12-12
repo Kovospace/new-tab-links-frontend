@@ -24,7 +24,13 @@ There are three: the save window, straight into a group from the right-click men
 
 ### The save window
 
-For when you want to decide everything yourself: the name, the group and the subgroup. Open it with the extension's button in the browser's top bar, or with **Alt+Shift+D**.
+For when you want to decide everything yourself: the name, the group and the subgroup. Click the **Tabilinks icon** in the browser's top bar:
+
+![The top of the browser with the Tabilinks icon ringed, right of the address bar](../../../images/en/tour/toolbar-icon_1x.webp)
+
+Can't see the icon? Click the puzzle piece next to it and pin Tabilinks to the bar.
+
+Or press **Alt+Shift+D**. The shortcut is yours to change: Settings → "UI and behavior" → **"Shortcut to save a page"**. It can even be Ctrl+D.
 
 ![The save window with the page's name, address, group and subgroup](../../../images/en/tour/save-dialog_1x.webp)
 

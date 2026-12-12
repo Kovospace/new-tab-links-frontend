@@ -24,7 +24,13 @@ Sú tri: ukladacie okno, rovno do skupiny z ponuky pravého tlačidla a Rýchle 
 
 ### Ukladacie okno
 
-Keď chcete o všetkom rozhodnúť sami: o názve, skupine aj podskupine. Otvoríte ho tlačidlom rozšírenia v hornej lište prehliadača alebo skratkou **Alt+Shift+D**.
+Keď chcete o všetkom rozhodnúť sami: o názve, skupine aj podskupine. Kliknite na **ikonu Tabilinks** v hornej lište prehliadača:
+
+![Horná časť prehliadača so zakrúžkovanou ikonou Tabilinks vpravo od adresného riadka](../../../images/sk/tour/toolbar-icon_1x.webp)
+
+Nevidíte ikonu? Kliknite na dielik skladačky vedľa a pripnite si Tabilinks na lištu.
+
+Alebo stlačte **Alt+Shift+D**. Skratku si môžete zmeniť: Nastavenia → „Vzhľad a správanie“ → **„Skratka na uloženie stránky“**. Môže to byť dokonca aj Ctrl+D.
 
 ![Ukladacie okno s názvom stránky, adresou, skupinou a podskupinou](../../../images/sk/tour/save-dialog_1x.webp)
 
