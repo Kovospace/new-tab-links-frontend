@@ -8,7 +8,9 @@ Kliknite pravým tlačidlom na stránku, na ktorej práve ste - alebo na odkaz n
 
 ![Uloženie z ponuky pravého tlačidla priamo do skupiny alebo podskupiny](../../../images/sk/tips/saving-from-webpage/1_1x.webp)
 
-Zbierate odkazy rýchlo? V Nastaveniach → „Vzhľad a správanie“ prepnite „Akcie v kontextovej ponuke prehliadača“ na **Rýchle zbieranie odkazov**: Rýchle uloženie je potom v ponuke pravého tlačidla samo a priamo, na jedno kliknutie.
+Po uložení z ponuky alebo skratkou sa na stránke na sekundu objaví „Tabilinks - uložené“.
+
+Zbierate odkazy rýchlo? V ponuke vpravo hore na novej karte zaškrtnite **„Režim rýchleho zbierania odkazov“**: Rýchle uloženie je potom v ponuke pravého tlačidla samo a priamo, na jedno kliknutie.
 
 Ak v otvorenej ploche nie je miesto na ďalšiu skupinu, Rýchle uloženie nič neuloží a povie vám prečo.
 
