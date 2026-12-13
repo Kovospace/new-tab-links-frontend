@@ -16,4 +16,8 @@
 
   - [Zmena pozadia](../../tips/sk/change-background.md)
 
+- **Vyberte si, ako Tabilinks pracuje** - zbierate materiál v rýchlom tempe a triediť chcete až neskôr? Tabilinks dokáže ukladať stránky jedným kliknutím, bez otázok.
+
+  - [Rýchle uloženie: stránka jedným kliknutím](../../tips/sk/flash-save.md)
+
 - **Ďalšie pribudne** - ďalšie možnosti prispôsobenia a balíčky tém sú na ceste.

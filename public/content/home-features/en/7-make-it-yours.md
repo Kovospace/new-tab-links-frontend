@@ -16,4 +16,8 @@
 
   - [Change background](../../tips/en/change-background.md)
 
+- **Choose how Tabilinks operates** - collecting material in a fast-paced workflow, and want to sort it later? Tabilinks can keep pages in one click, with no questions.
+
+  - [Flash save: keep a page in one click](../../tips/en/flash-save.md)
+
 - **More is coming** - more customizations and theme packs are on their way.

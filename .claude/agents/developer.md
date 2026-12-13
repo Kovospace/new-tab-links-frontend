@@ -149,6 +149,8 @@ memory. The non-negotiables:
 - **Style a component only when asked to.** The owner writes the visual identity by hand, page
   by page. A class exists only where a rule uses it — never add an empty rule as a hook for
   later (`CLAUDE.md`, "What this project is").
+- **Never give a feature its own home page highlight.** `public/content/home-features/` holds the
+  philosophy and principles of Tabilinks; load the `home-highlights` skill before touching it.
 - **Every user-visible string goes in `public/i18n/en.json` and `public/i18n/sk.json`**, with
   matching key sets. No literal text in a template or a class.
 - **Never bake an environment-dependent value into the bundle.** Anything that differs between a
