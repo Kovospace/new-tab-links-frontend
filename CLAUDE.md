@@ -34,6 +34,10 @@ but the file's header comment. That is deliberate: the file is there to write in
 What is deliberately absent: anything that belongs to the extension rather than the portal —
 the environment/group/subgroup/link CRUD and the sync snapshot are not consumed here.
 
+**The home page highlights are philosophy, not features.** `public/content/home-features/` says what
+Tabilinks brings to people and which principles it follows. A new feature never gets a highlight of
+its own - load the **`home-highlights`** skill before touching or proposing one.
+
 ## How work arrives
 
 Tasks come as assignment files in `.claude/assignments/*.md`. Each one is a numbered increment;
@@ -315,6 +319,7 @@ probes only when it is set, and `NEWTABLINKS_BACKEND_BASE_URL` pointing at the b
 ├── skills/authentication-flows/           identity, sessions, the pairing code
 ├── skills/deployment-pipeline/            image, nginx, runtime config, CI/CD
 ├── skills/cross-project-contracts/        cross-repo knowledge
+├── skills/home-highlights/                what a home page highlight may and may not be
 ├── hooks/enforce-branch-policy.sh         PreToolUse guard on branch creation and push
 ├── hooks/enforce-branch-policy.test.sh    its own test suite
 ├── settings.json                          registers the hook
