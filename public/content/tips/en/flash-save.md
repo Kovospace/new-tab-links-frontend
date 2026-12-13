@@ -2,7 +2,7 @@
 
 Found something worth keeping but no time to decide where it goes? Flash save keeps it now, and you sort it out later.
 
-Right-click any page - or a link on it - open the **Tabilinks** entry and choose **Flash save**. The page is saved at once, with no questions, into a group called "Flash save" in the space you have open. The group is made the first time you use it, and the extension's icon in the toolbar shows a tick to say the page was kept.
+Right-click any page - or a link on it - open the **Tabilinks** entry and choose **Flash save**. The page is saved at once, with no questions, into a group called "Flash save" in the space you have open. The group is made the first time you use it, and a brief "Tabilinks - saved" on the page tells you it was kept, along with a tick on the extension's icon in the toolbar.
 
 ![The new tab page with the "Flash save" group holding a few saved pages](../../../images/en/tips/flash-save/3_1x.webp)
 
@@ -12,7 +12,9 @@ Right-click any page - or a link on it - open the **Tabilinks** entry and choose
 
 ## One click instead of two
 
-In Settings → "UI and behavior", "Browser context menu actions" decides what the right-click menu offers:
+Open the menu at the top right of the new tab and tick **"Fast link grabbing mode"**. Untick it when you are done collecting.
+
+The same choice is in Settings → "UI and behavior", where "Browser context menu actions" decides what the right-click menu offers:
 
 - **Standard** - the Tabilinks entry with Flash save, Add bookmark… and Save to group.
 - **Fast-paced link grabbing** - only "Tabilinks: Flash save", straight in the menu, one click.

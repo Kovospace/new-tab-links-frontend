@@ -2,7 +2,7 @@
 
 Našli ste niečo, čo stojí za to si ponechať, ale nemáte čas rozhodovať, kam to patrí? Rýchle uloženie to uloží hneď a roztriedite si to neskôr.
 
-Kliknite pravým tlačidlom na ktorúkoľvek stránku - alebo na odkaz na nej - otvorte položku **Tabilinks** a zvoľte **Rýchle uloženie**. Stránka sa uloží hneď, bez otázok, do skupiny „Rýchle uloženie“ v ploche, ktorú máte otvorenú. Skupina sa vytvorí pri prvom použití a ikona rozšírenia na lište ukáže fajku na znak, že stránka je uložená.
+Kliknite pravým tlačidlom na ktorúkoľvek stránku - alebo na odkaz na nej - otvorte položku **Tabilinks** a zvoľte **Rýchle uloženie**. Stránka sa uloží hneď, bez otázok, do skupiny „Rýchle uloženie“ v ploche, ktorú máte otvorenú. Skupina sa vytvorí pri prvom použití a krátky nápis „Tabilinks - uložené“ na stránke vám spolu s fajkou na ikone rozšírenia na lište povie, že je uložená.
 
 ![Nová karta so skupinou „Rýchle uloženie“ s niekoľkými uloženými stránkami](../../../images/sk/tips/flash-save/3_1x.webp)
 
@@ -12,7 +12,9 @@ Kliknite pravým tlačidlom na ktorúkoľvek stránku - alebo na odkaz na nej - 
 
 ## Jedno kliknutie namiesto dvoch
 
-V Nastaveniach → „Vzhľad a správanie“ určuje „Akcie v kontextovej ponuke prehliadača“, čo ponúkne ponuka pravého tlačidla:
+Otvorte ponuku vpravo hore na novej karte a zaškrtnite **„Režim rýchleho zbierania odkazov“**. Keď dozbierate, zase ho odškrtnite.
+
+Tú istú voľbu nájdete v Nastaveniach → „Vzhľad a správanie“, kde určuje „Akcie v kontextovej ponuke prehliadača“, čo ponúkne ponuka pravého tlačidla:
 
 - **Štandardné** - položka Tabilinks s Rýchlym uložením, Pridaním záložky… a Uložením do skupiny.
 - **Rýchle zbieranie odkazov** - len „Tabilinks: Rýchle uloženie“, priamo v ponuke, jedným kliknutím.

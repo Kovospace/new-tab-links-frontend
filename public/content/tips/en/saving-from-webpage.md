@@ -8,7 +8,9 @@ Right-click the page you are on - or a link on it - and open the **Tabilinks** e
 
 ![Saving from the right-click menu straight into a group or subgroup](../../../images/sk/tips/saving-from-webpage/1_1x.webp)
 
-Grabbing links fast? In Settings → "UI and behavior", set "Browser context menu actions" to **Fast-paced link grabbing**: Flash save is then alone and straight in the right-click menu, one click away.
+After a save from the menu or with the shortcut, "Tabilinks - saved" appears on the page for a second.
+
+Grabbing links fast? Tick **"Fast link grabbing mode"** in the menu at the top right of the new tab: Flash save is then alone and straight in the right-click menu, one click away.
 
 If the open space has no room for another group, Flash save does not save anything and tells you why.
 
